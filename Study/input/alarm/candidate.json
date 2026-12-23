@@ -1,0 +1,18 @@
+{
+  "source_lock": "571ee838ecbc5d6810eaad4d87dbe001401d5b1d165a9f9392391f21661c6f00",
+  "choices": {
+    "L": "near_pace_3",
+    "R": "hold_PI_1.0"
+  },
+  "fixed_before_confirmation": "2026-12-19T17:51:24.392571+08:00",
+  "selected_on": "Chengbei observations before 2026-03-20 and simulated 24-day increments",
+  "model": "f29f7d3e8a74ba471aed1133e2911a10b0f4923df25922424a99ade00ce02326",
+  "code": "c0866fa140161a0799aa8814841d440c9ac867db21f8fa5ebd402da819106481",
+  "frozen_forecast": true,
+  "limit_L_mm": 45.0,
+  "limit_rate_mm_per_day": 3.0,
+  "rate_days": 3,
+  "half_width_mm": 0.2823234677535438,
+  "proximity_mm": 2.5,
+  "slowing_multiplier": 3
+}

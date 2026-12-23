@@ -1,3 +1,2 @@
-numpy==2.4.6
-pandas==3.0.5
-scipy==1.18.0
+-r PC-STAF/requirements.txt
+scikit-learn==1.9.0

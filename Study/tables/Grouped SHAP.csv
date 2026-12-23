@@ -1,0 +1,241 @@
+﻿Scope,Horizon (days),Targets,Background,Weighting,Group,Input group,Mean absolute SHAP value (mm),Importance share (%),Mean SHAP value (mm),Rank,Targets with nonzero contributions
+All observed origins,1,117,Zero rate,Equal weight per target,G1,Most recent observed rate,0.13820094548768727,53.48319475688099,0.13446186385588618,1,117
+All observed origins,1,117,Zero rate,Equal weight per target,G2,Second most recent observed rate,0.046707415488367515,18.075576764975747,0.041993021595652505,2,117
+All observed origins,1,117,Zero rate,Equal weight per target,G3,Third and fourth most recent rates,0.04081980860501938,15.79709723299515,0.03775745236516891,3,117
+All observed origins,1,117,Zero rate,Equal weight per target,G4,Fifth to seventh most recent rates,0.012657155989037277,4.898267059180245,-0.00577451922988705,5,117
+All observed origins,1,117,Zero rate,Equal weight per target,G5,Earlier rates at the same point,0.00013386741251629036,0.05180613540626146,0.00013386741251629036,6,3
+All observed origins,1,117,Zero rate,Equal weight per target,G6,Spatial dependence and observation timing,0.01988149926455099,7.694058050561612,0.01988149926455099,4,17
+All observed origins,1,117,Zero rate,Equal weight per point,G1,Most recent observed rate,0.1363322958282394,53.09278553967603,0.13284459838262158,1,117
+All observed origins,1,117,Zero rate,Equal weight per point,G2,Second most recent observed rate,0.04350602623803591,16.942838868126085,0.03890406747449663,2,117
+All observed origins,1,117,Zero rate,Equal weight per point,G3,Third and fourth most recent rates,0.03854516667724138,15.010898595620542,0.035602738783085314,3,117
+All observed origins,1,117,Zero rate,Equal weight per point,G4,Fifth to seventh most recent rates,0.012414019483063867,4.834473519979754,-0.00419847740720263,5,117
+All observed origins,1,117,Zero rate,Equal weight per point,G5,Earlier rates at the same point,0.0012785485990599635,0.4979136173094731,0.0012785485990599635,6,3
+All observed origins,1,117,Zero rate,Equal weight per point,G6,Spatial dependence and observation timing,0.024705150719702564,9.62108985928811,0.024705150719702564,4,17
+All observed origins,3,79,Zero rate,Equal weight per target,G1,Most recent observed rate,0.26175879735504765,43.34894818368203,0.24645680994984656,1,79
+All observed origins,3,79,Zero rate,Equal weight per target,G2,Second most recent observed rate,0.15451540648105136,25.588749707015335,0.13832778192378162,2,79
+All observed origins,3,79,Zero rate,Equal weight per target,G3,Third and fourth most recent rates,0.13811634810195533,22.872959677722164,0.12738090374365824,3,79
+All observed origins,3,79,Zero rate,Equal weight per target,G4,Fifth to seventh most recent rates,0.04870425500240716,8.065739328563854,-0.026684306544767025,4,79
+All observed origins,3,79,Zero rate,Equal weight per target,G5,Earlier rates at the same point,0.0006807445952017964,0.11273570356337527,0.0006807445952017964,5,1
+All observed origins,3,79,Zero rate,Equal weight per target,G6,Spatial dependence and observation timing,6.562183237304583e-05,0.010867399453241632,6.562183237304583e-05,6,1
+All observed origins,3,79,Zero rate,Equal weight per point,G1,Most recent observed rate,0.25155932531374264,43.4127854283584,0.2340181078002717,1,79
+All observed origins,3,79,Zero rate,Equal weight per point,G2,Second most recent observed rate,0.14444917119941292,24.92827831670822,0.1273723996144807,2,79
+All observed origins,3,79,Zero rate,Equal weight per point,G3,Third and fourth most recent rates,0.12812338090027806,22.110859283163066,0.11620907283709918,3,79
+All observed origins,3,79,Zero rate,Equal weight per point,G4,Fifth to seventh most recent rates,0.0497765121367494,8.590168693089302,-0.017823854166777408,4,79
+All observed origins,3,79,Zero rate,Equal weight per point,G5,Earlier rates at the same point,0.005377882302094192,0.9280866457588122,0.005377882302094192,5,1
+All observed origins,3,79,Zero rate,Equal weight per point,G6,Spatial dependence and observation timing,0.00017280415858235404,0.029821632922204074,0.00017280415858235404,6,1
+Common origins,1,71,Zero rate,Equal weight per target,G1,Most recent observed rate,0.09849859837744937,47.884252144438264,0.09267791604053735,1,71
+Common origins,1,71,Zero rate,Equal weight per target,G2,Second most recent observed rate,0.05120367221939749,24.892227825204607,0.045203318233472775,2,71
+Common origins,1,71,Zero rate,Equal weight per target,G3,Third and fourth most recent rates,0.04276794731839515,20.791272229544152,0.03887342189622598,3,71
+Common origins,1,71,Zero rate,Equal weight per target,G4,Fifth to seventh most recent rates,0.013231226643895637,6.432247800812967,-0.006269790857084284,4,71
+Common origins,1,71,Zero rate,Equal weight per target,G5,Earlier rates at the same point,0.0,0.0,0.0,5,0
+Common origins,1,71,Zero rate,Equal weight per target,G6,Spatial dependence and observation timing,0.0,0.0,0.0,5,0
+Common origins,1,71,Zero rate,Equal weight per point,G1,Most recent observed rate,0.1009831631524848,48.338039141289485,0.0935664727537149,1,71
+Common origins,1,71,Zero rate,Equal weight per point,G2,Second most recent observed rate,0.05358017749132685,25.64745088111519,0.04637980145729462,2,71
+Common origins,1,71,Zero rate,Equal weight per point,G3,Third and fourth most recent rates,0.04098311609456786,19.617562057546685,0.035290201617029456,3,71
+Common origins,1,71,Zero rate,Equal weight per point,G4,Fifth to seventh most recent rates,0.013363885812580073,6.3969479200486274,-0.005862175201952041,4,71
+Common origins,1,71,Zero rate,Equal weight per point,G5,Earlier rates at the same point,0.0,0.0,0.0,5,0
+Common origins,1,71,Zero rate,Equal weight per point,G6,Spatial dependence and observation timing,0.0,0.0,0.0,5,0
+Common origins,3,71,Zero rate,Equal weight per target,G1,Most recent observed rate,0.2658679353903034,44.49019956666733,0.24884178039015012,1,71
+Common origins,3,71,Zero rate,Equal weight per target,G2,Second most recent observed rate,0.15174378828397223,25.39272520338029,0.13373220603010866,2,71
+Common origins,3,71,Zero rate,Equal weight per target,G3,Third and fourth most recent rates,0.13325923730938996,22.299530228393497,0.12131416541776371,3,71
+Common origins,3,71,Zero rate,Equal weight per target,G4,Fifth to seventh most recent rates,0.04671668299151519,7.817545001558875,-0.024386855941627483,4,71
+Common origins,3,71,Zero rate,Equal weight per target,G5,Earlier rates at the same point,0.0,0.0,0.0,5,0
+Common origins,3,71,Zero rate,Equal weight per target,G6,Spatial dependence and observation timing,0.0,0.0,0.0,5,0
+Common origins,3,71,Zero rate,Equal weight per point,G1,Most recent observed rate,0.2720919841969187,45.00044482973211,0.25058796143669315,1,71
+Common origins,3,71,Zero rate,Equal weight per point,G2,Second most recent observed rate,0.15795654703961381,26.12394077514181,0.13630065586551082,2,71
+Common origins,3,71,Zero rate,Equal weight per point,G3,Third and fourth most recent rates,0.1280723758140648,21.18149088090191,0.11084007713509464,3,71
+Common origins,3,71,Zero rate,Equal weight per point,G4,Fifth to seventh most recent rates,0.04652196976191281,7.694123514224167,-0.022632292361136938,4,71
+Common origins,3,71,Zero rate,Equal weight per point,G5,Earlier rates at the same point,0.0,0.0,0.0,5,0
+Common origins,3,71,Zero rate,Equal weight per point,G6,Spatial dependence and observation timing,0.0,0.0,0.0,5,0
+Simulated gaps,1,74,Zero rate,Equal weight per target,G1,Most recent observed rate,0.16248941165499645,81.86717134516064,0.1612170392426296,1,73
+Simulated gaps,1,74,Zero rate,Equal weight per target,G2,Second most recent observed rate,0.01620556839255868,8.164864595338853,0.0008288586489376121,2,74
+Simulated gaps,1,74,Zero rate,Equal weight per target,G3,Third and fourth most recent rates,0.010202162167250483,5.140163594233361,0.006912251913928119,3,74
+Simulated gaps,1,74,Zero rate,Equal weight per target,G4,Fifth to seventh most recent rates,0.009582185927514003,4.827800465267142,-0.0023867492631958385,4,74
+Simulated gaps,1,74,Zero rate,Equal weight per target,G5,Earlier rates at the same point,4.5682336965437045e-19,2.3016168682655213e-16,-1.4329718419706543e-19,5,0
+Simulated gaps,1,74,Zero rate,Equal weight per target,G6,Spatial dependence and observation timing,0.0,0.0,0.0,6,0
+Simulated gaps,1,74,Zero rate,Equal weight per point,G1,Most recent observed rate,0.15619805674390483,80.93791761131523,0.15529836103875141,1,73
+Simulated gaps,1,74,Zero rate,Equal weight per point,G2,Second most recent observed rate,0.01760909158852525,9.124589856703045,5.256600205933535e-05,2,74
+Simulated gaps,1,74,Zero rate,Equal weight per point,G3,Third and fourth most recent rates,0.010145827819441088,5.257313652082659,0.00712128805033609,3,74
+Simulated gaps,1,74,Zero rate,Equal weight per point,G4,Fifth to seventh most recent rates,0.009032044162103556,4.68017887989906,-0.0027056119000325577,4,74
+Simulated gaps,1,74,Zero rate,Equal weight per point,G5,Earlier rates at the same point,3.1300860513355015e-19,1.621932130402165e-16,-9.81851076905819e-20,5,0
+Simulated gaps,1,74,Zero rate,Equal weight per point,G6,Spatial dependence and observation timing,0.0,0.0,0.0,6,0
+Simulated gaps,3,61,Zero rate,Equal weight per target,G1,Most recent observed rate,0.4821384756131759,81.91355058985528,0.4778022917741208,1,60
+Simulated gaps,3,61,Zero rate,Equal weight per target,G2,Second most recent observed rate,0.04313683593113697,7.32878948903142,0.006939456893992533,2,61
+Simulated gaps,3,61,Zero rate,Equal weight per target,G3,Third and fourth most recent rates,0.03234694686948763,5.495627092302372,0.026056683423619543,3,61
+Simulated gaps,3,61,Zero rate,Equal weight per target,G4,Fifth to seventh most recent rates,0.030972024389620312,5.262032828810941,-0.00826586916036365,4,61
+Simulated gaps,3,61,Zero rate,Equal weight per target,G5,Earlier rates at the same point,1.205269440212374e-18,2.0477083713280156e-16,1.205269440212374e-18,5,0
+Simulated gaps,3,61,Zero rate,Equal weight per target,G6,Spatial dependence and observation timing,0.0,0.0,0.0,6,0
+Simulated gaps,3,61,Zero rate,Equal weight per point,G1,Most recent observed rate,0.522686560630854,81.62470904266304,0.5187592372822636,1,60
+Simulated gaps,3,61,Zero rate,Equal weight per point,G2,Second most recent observed rate,0.048304476742389225,7.543409677105175,-0.00029591426556537615,2,61
+Simulated gaps,3,61,Zero rate,Equal weight per point,G3,Third and fourth most recent rates,0.0398487844033226,6.2229367992535565,0.035662634243370454,3,61
+Simulated gaps,3,61,Zero rate,Equal weight per point,G4,Fifth to seventh most recent rates,0.02951353048795472,4.608944480978233,-0.013560808883803488,4,61
+Simulated gaps,3,61,Zero rate,Equal weight per point,G5,Earlier rates at the same point,9.548238422461663e-19,1.4910890040156183e-16,9.548238422461663e-19,5,0
+Simulated gaps,3,61,Zero rate,Equal weight per point,G6,Spatial dependence and observation timing,0.0,0.0,0.0,6,0
+Daily monitoring,1,98,Zero rate,Equal weight per target,G1,Most recent observed rate,0.12540996489458056,54.83463602181494,0.12094595927294051,1,98
+Daily monitoring,1,98,Zero rate,Equal weight per target,G2,Second most recent observed rate,0.04907172389235305,21.456270407715106,0.04354455985035175,2,98
+Daily monitoring,1,98,Zero rate,Equal weight per target,G3,Third and fourth most recent rates,0.04131273248223792,18.06370530949748,0.03765665411425317,3,98
+Daily monitoring,1,98,Zero rate,Equal weight per target,G4,Fifth to seventh most recent rates,0.012911327492776221,5.645388260972484,-0.007419870122205811,4,98
+Daily monitoring,1,98,Zero rate,Equal weight per target,G5,Earlier rates at the same point,0.0,0.0,0.0,5,0
+Daily monitoring,1,98,Zero rate,Equal weight per target,G6,Spatial dependence and observation timing,0.0,0.0,0.0,5,0
+Daily monitoring,1,98,Zero rate,Equal weight per point,G1,Most recent observed rate,0.1284492370698745,55.931000073767535,0.1235756018751052,1,98
+Daily monitoring,1,98,Zero rate,Equal weight per point,G2,Second most recent observed rate,0.04926298265674356,21.45071430131948,0.042985349134431035,2,98
+Daily monitoring,1,98,Zero rate,Equal weight per point,G3,Third and fourth most recent rates,0.039285266701006655,17.106090350359192,0.03511591893259571,3,98
+Daily monitoring,1,98,Zero rate,Equal weight per point,G4,Fifth to seventh most recent rates,0.01265912064262701,5.512195274553804,-0.0074376436034298095,4,98
+Daily monitoring,1,98,Zero rate,Equal weight per point,G5,Earlier rates at the same point,0.0,0.0,0.0,5,0
+Daily monitoring,1,98,Zero rate,Equal weight per point,G6,Spatial dependence and observation timing,0.0,0.0,0.0,5,0
+Daily monitoring,3,76,Zero rate,Equal weight per target,G1,Most recent observed rate,0.2663452569096871,43.34171440461577,0.25043924368585957,1,76
+Daily monitoring,3,76,Zero rate,Equal weight per target,G2,Second most recent observed rate,0.15757505241318084,25.641804168865793,0.14074844267601885,2,76
+Daily monitoring,3,76,Zero rate,Equal weight per target,G3,Third and fourth most recent rates,0.14115614397963883,22.969995222767633,0.1299969320808827,3,76
+Daily monitoring,3,76,Zero rate,Equal weight per target,G4,Fifth to seventh most recent rates,0.04944759256985045,8.0464862037508,-0.028586833089034307,4,76
+Daily monitoring,3,76,Zero rate,Equal weight per target,G5,Earlier rates at the same point,0.0,0.0,0.0,5,0
+Daily monitoring,3,76,Zero rate,Equal weight per target,G6,Spatial dependence and observation timing,0.0,0.0,0.0,5,0
+Daily monitoring,3,76,Zero rate,Equal weight per point,G1,Most recent observed rate,0.2597434960049629,43.63421208966708,0.23846147339338378,1,76
+Daily monitoring,3,76,Zero rate,Equal weight per point,G2,Second most recent observed rate,0.15632198156684438,26.260470821700142,0.13492917131025048,2,76
+Daily monitoring,3,76,Zero rate,Equal weight per point,G3,Third and fourth most recent rates,0.13079540334751383,21.97227055845096,0.11374424151361567,3,76
+Daily monitoring,3,76,Zero rate,Equal weight per point,G4,Fifth to seventh most recent rates,0.048413981546849554,8.133046530181831,-0.025808774068610374,4,76
+Daily monitoring,3,76,Zero rate,Equal weight per point,G5,Earlier rates at the same point,0.0,0.0,0.0,5,0
+Daily monitoring,3,76,Zero rate,Equal weight per point,G6,Spatial dependence and observation timing,0.0,0.0,0.0,5,0
+Resumed monitoring,1,19,Zero rate,Equal weight per target,G1,Most recent observed rate,0.20417547696792174,49.60964389969299,0.20417547696792174,1,19
+Resumed monitoring,1,19,Zero rate,Equal weight per target,G2,Second most recent observed rate,0.03451256161517906,8.385707809876918,0.03399035059773015,4,19
+Resumed monitoring,1,19,Zero rate,Equal weight per target,G3,Third and fourth most recent rates,0.03827735913305017,9.30046146682749,0.03827735913305017,3,19
+Resumed monitoring,1,19,Zero rate,Equal weight per target,G4,Fifth to seventh most recent rates,0.011346166127646927,2.756840682232163,0.0027120274778623514,5,19
+Resumed monitoring,1,19,Zero rate,Equal weight per target,G5,Earlier rates at the same point,0.0008243414349687353,0.20029479371308628,0.0008243414349687353,6,3
+Resumed monitoring,1,19,Zero rate,Equal weight per target,G6,Spatial dependence and observation timing,0.12242817968170873,29.74705134765735,0.12242817968170873,2,17
+Resumed monitoring,1,19,Zero rate,Equal weight per point,G1,Most recent observed rate,0.1994870996880682,49.54630555808676,0.1994870996880682,1,19
+Resumed monitoring,1,19,Zero rate,Equal weight per point,G2,Second most recent observed rate,0.033111230402605066,8.223785605670457,0.03261512993602861,4,19
+Resumed monitoring,1,19,Zero rate,Equal weight per point,G3,Third and fourth most recent rates,0.03732954959814109,9.271483086511978,0.03732954959814109,3,19
+Resumed monitoring,1,19,Zero rate,Equal weight per point,G4,Fifth to seventh most recent rates,0.011422708571352056,2.837040641034678,0.0032202768540567084,5,19
+Resumed monitoring,1,19,Zero rate,Equal weight per point,G5,Earlier rates at the same point,0.0013984236521352275,0.3473243416576266,0.0013984236521352275,6,3
+Resumed monitoring,1,19,Zero rate,Equal weight per point,G6,Spatial dependence and observation timing,0.11987858552620938,29.77406076703849,0.11987858552620938,2,17
+Resumed monitoring,3,3,Zero rate,Equal weight per target,G1,Most recent observed rate,0.14556848863751556,43.686920021807616,0.14556848863751556,1,3
+Resumed monitoring,3,3,Zero rate,Equal weight per target,G2,Second most recent observed rate,0.07700437620043778,23.10997425256449,0.07700437620043778,2,3
+Resumed monitoring,3,3,Zero rate,Equal weight per target,G3,Third and fourth most recent rates,0.061108185867306174,18.339329161481373,0.061108185867306174,3,3
+Resumed monitoring,3,3,Zero rate,Equal weight per target,G4,Fifth to seventh most recent rates,0.029873036627177305,8.965271084113512,0.021513032576670824,4,3
+Resumed monitoring,3,3,Zero rate,Equal weight per target,G5,Earlier rates at the same point,0.017926274340313974,5.379898635510383,0.017926274340313974,5,1
+Resumed monitoring,3,3,Zero rate,Equal weight per target,G6,Spatial dependence and observation timing,0.0017280415858235403,0.5186068445226324,0.0017280415858235403,6,1
+Resumed monitoring,3,3,Zero rate,Equal weight per point,G1,Most recent observed rate,0.14556848863751556,43.686920021807616,0.14556848863751556,1,3
+Resumed monitoring,3,3,Zero rate,Equal weight per point,G2,Second most recent observed rate,0.07700437620043778,23.10997425256449,0.07700437620043778,2,3
+Resumed monitoring,3,3,Zero rate,Equal weight per point,G3,Third and fourth most recent rates,0.061108185867306174,18.339329161481373,0.061108185867306174,3,3
+Resumed monitoring,3,3,Zero rate,Equal weight per point,G4,Fifth to seventh most recent rates,0.029873036627177305,8.965271084113512,0.021513032576670824,4,3
+Resumed monitoring,3,3,Zero rate,Equal weight per point,G5,Earlier rates at the same point,0.017926274340313974,5.379898635510383,0.017926274340313974,5,1
+Resumed monitoring,3,3,Zero rate,Equal weight per point,G6,Spatial dependence and observation timing,0.0017280415858235403,0.5186068445226324,0.0017280415858235403,6,1
+All observed origins,1,117,Point-specific mean rate over earlier short intervals,Equal weight per target,G1,Most recent observed rate,0.09206145980886335,38.990597917065415,-0.033731173465801866,1,117
+All observed origins,1,117,Point-specific mean rate over earlier short intervals,Equal weight per target,G2,Second most recent observed rate,0.04752996478692797,20.1302667790302,-0.035428461281800855,2,117
+All observed origins,1,117,Point-specific mean rate over earlier short intervals,Equal weight per target,G3,Third and fourth most recent rates,0.046126539786388976,19.535877117858387,-0.036074744118175225,3,117
+All observed origins,1,117,Point-specific mean rate over earlier short intervals,Equal weight per target,G4,Fifth to seventh most recent rates,0.013327792947630224,5.644692328601542,0.005772160810684175,5,117
+All observed origins,1,117,Point-specific mean rate over earlier short intervals,Equal weight per target,G5,Earlier rates at the same point,0.0001368254260627223,0.05794938711073037,-0.0001368254260627223,6,3
+All observed origins,1,117,Point-specific mean rate over earlier short intervals,Equal weight per target,G6,Spatial dependence and observation timing,0.03692936403879202,15.640616470333725,0.030683465482110765,4,17
+All observed origins,1,117,Point-specific mean rate over earlier short intervals,Equal weight per point,G1,Most recent observed rate,0.08730799535250211,34.95858143592407,-0.04613373568732553,1,117
+All observed origins,1,117,Point-specific mean rate over earlier short intervals,Equal weight per point,G2,Second most recent observed rate,0.05879767922690191,23.54290061520791,-0.051571550879339775,2,117
+All observed origins,1,117,Point-specific mean rate over earlier short intervals,Equal weight per point,G3,Third and fourth most recent rates,0.05356284523528594,21.44684549837025,-0.04643516407581696,3,117
+All observed origins,1,117,Point-specific mean rate over earlier short intervals,Equal weight per point,G4,Fifth to seventh most recent rates,0.01322728946872916,5.296276408617109,0.006189748260197304,5,117
+All observed origins,1,117,Point-specific mean rate over earlier short intervals,Equal weight per point,G5,Earlier rates at the same point,0.0010982850586766684,0.4397591252506821,-0.0010982850586766684,6,3
+All observed origins,1,117,Point-specific mean rate over earlier short intervals,Equal weight per point,G6,Spatial dependence and observation timing,0.03575286839587974,14.315636916629977,0.022950180937477437,4,17
+All observed origins,3,79,Point-specific mean rate over earlier short intervals,Equal weight per target,G1,Most recent observed rate,0.22320847543947545,38.49240202564905,-0.1481084328599352,1,79
+All observed origins,3,79,Point-specific mean rate over earlier short intervals,Equal weight per target,G2,Second most recent observed rate,0.1444624592702576,24.912616104277507,-0.09663122663932971,3,79
+All observed origins,3,79,Point-specific mean rate over earlier short intervals,Equal weight per target,G3,Third and fourth most recent rates,0.1587166677673092,27.370760773496,-0.12411857119870791,2,79
+All observed origins,3,79,Point-specific mean rate over earlier short intervals,Equal weight per target,G4,Fifth to seventh most recent rates,0.05146509032134753,8.875177983431076,0.023490939359839137,4,79
+All observed origins,3,79,Point-specific mean rate over earlier short intervals,Equal weight per target,G5,Earlier rates at the same point,0.0020059630855985317,0.34592923672563386,-0.0020059630855985317,5,1
+All observed origins,3,79,Point-specific mean rate over earlier short intervals,Equal weight per target,G6,Spatial dependence and observation timing,1.8056644220876448e-05,0.0031138764207569473,1.8056644220876448e-05,6,1
+All observed origins,3,79,Point-specific mean rate over earlier short intervals,Equal weight per point,G1,Most recent observed rate,0.2669433872923336,37.011414203299594,-0.22944186740275946,1,79
+All observed origins,3,79,Point-specific mean rate over earlier short intervals,Equal weight per point,G2,Second most recent observed rate,0.17034700712671585,23.61842974650969,-0.13823572682631338,3,79
+All observed origins,3,79,Point-specific mean rate over earlier short intervals,Equal weight per point,G3,Third and fourth most recent rates,0.20733671147697308,28.74701256270699,-0.19212108084961582,2,79
+All observed origins,3,79,Point-specific mean rate over earlier short intervals,Equal weight per point,G4,Fifth to seventh most recent rates,0.06072435222517928,8.419366275486361,0.028197134757217763,4,79
+All observed origins,3,79,Point-specific mean rate over earlier short intervals,Equal weight per point,G5,Earlier rates at the same point,0.0158471083762284,2.1971845715543306,-0.0158471083762284,5,1
+All observed origins,3,79,Point-specific mean rate over earlier short intervals,Equal weight per point,G6,Spatial dependence and observation timing,4.754916311497464e-05,0.006592640443051437,4.754916311497464e-05,6,1
+Common origins,1,71,Point-specific mean rate over earlier short intervals,Equal weight per target,G1,Most recent observed rate,0.08157731596496484,42.19708826050208,-0.05213841746455611,1,71
+Common origins,1,71,Point-specific mean rate over earlier short intervals,Equal weight per target,G2,Second most recent observed rate,0.04727476526182394,24.45358024655331,-0.03323080308888523,3,71
+Common origins,1,71,Point-specific mean rate over earlier short intervals,Equal weight per target,G3,Third and fourth most recent rates,0.050386916839485055,26.06338725294007,-0.0398420392356638,2,71
+Common origins,1,71,Point-specific mean rate over earlier short intervals,Equal weight per target,G4,Fifth to seventh most recent rates,0.014085516320478298,7.28594424000453,0.007198370105185184,4,71
+Common origins,1,71,Point-specific mean rate over earlier short intervals,Equal weight per target,G5,Earlier rates at the same point,0.0,0.0,0.0,5,0
+Common origins,1,71,Point-specific mean rate over earlier short intervals,Equal weight per target,G6,Spatial dependence and observation timing,0.0,0.0,0.0,5,0
+Common origins,1,71,Point-specific mean rate over earlier short intervals,Equal weight per point,G1,Most recent observed rate,0.09028368272760239,37.381950039601676,-0.07398959495744178,1,71
+Common origins,1,71,Point-specific mean rate over earlier short intervals,Equal weight per point,G2,Second most recent observed rate,0.06119193335008152,25.33651404341789,-0.05289138900270838,3,71
+Common origins,1,71,Point-specific mean rate over earlier short intervals,Equal weight per point,G3,Third and fourth most recent rates,0.07237182664753726,29.965547774291558,-0.0674583334114384,2,71
+Common origins,1,71,Point-specific mean rate over earlier short intervals,Equal weight per point,G4,Fifth to seventh most recent rates,0.01766933912258959,7.315988142688875,0.01278166623124425,4,71
+Common origins,1,71,Point-specific mean rate over earlier short intervals,Equal weight per point,G5,Earlier rates at the same point,0.0,0.0,0.0,5,0
+Common origins,1,71,Point-specific mean rate over earlier short intervals,Equal weight per point,G6,Spatial dependence and observation timing,0.0,0.0,0.0,5,0
+Common origins,3,71,Point-specific mean rate over earlier short intervals,Equal weight per target,G1,Most recent observed rate,0.22477375360019816,38.82291424180874,-0.1454276508445916,1,71
+Common origins,3,71,Point-specific mean rate over earlier short intervals,Equal weight per target,G2,Second most recent observed rate,0.14433974166249397,24.9303547344546,-0.10236056059509306,3,71
+Common origins,3,71,Point-specific mean rate over earlier short intervals,Equal weight per target,G3,Third and fourth most recent rates,0.157668239534769,27.232452384111,-0.1248782816442294,2,71
+Common origins,3,71,Point-specific mean rate over earlier short intervals,Equal weight per target,G4,Fifth to seventh most recent rates,0.05219013784505509,9.014278639625672,0.02614664450578803,4,71
+Common origins,3,71,Point-specific mean rate over earlier short intervals,Equal weight per target,G5,Earlier rates at the same point,0.0,0.0,0.0,5,0
+Common origins,3,71,Point-specific mean rate over earlier short intervals,Equal weight per target,G6,Spatial dependence and observation timing,0.0,0.0,0.0,5,0
+Common origins,3,71,Point-specific mean rate over earlier short intervals,Equal weight per point,G1,Most recent observed rate,0.25164948582397095,34.551227378376346,-0.2082872042596332,1,71
+Common origins,3,71,Point-specific mean rate over earlier short intervals,Equal weight per point,G2,Second most recent observed rate,0.18633372280120497,25.583437230891903,-0.16183104405170948,3,71
+Common origins,3,71,Point-specific mean rate over earlier short intervals,Equal weight per point,G3,Third and fourth most recent rates,0.22565766322158284,30.982575649273596,-0.21015272782079586,2,71
+Common origins,3,71,Point-specific mean rate over earlier short intervals,Equal weight per point,G4,Fifth to seventh most recent rates,0.064696454836646,8.88275974145815,0.04624457507583634,4,71
+Common origins,3,71,Point-specific mean rate over earlier short intervals,Equal weight per point,G5,Earlier rates at the same point,0.0,0.0,0.0,5,0
+Common origins,3,71,Point-specific mean rate over earlier short intervals,Equal weight per point,G6,Spatial dependence and observation timing,0.0,0.0,0.0,5,0
+Simulated gaps,1,74,Point-specific mean rate over earlier short intervals,Equal weight per target,G1,Most recent observed rate,0.1489284678003591,71.93609173375113,-0.11789459961746888,1,74
+Simulated gaps,1,74,Point-specific mean rate over earlier short intervals,Equal weight per target,G2,Second most recent observed rate,0.026025699365633145,12.57104920672997,-0.017470492619736357,2,74
+Simulated gaps,1,74,Point-specific mean rate over earlier short intervals,Equal weight per target,G3,Third and fourth most recent rates,0.019677692993179858,9.504806899400364,-0.0168878274621318,3,74
+Simulated gaps,1,74,Point-specific mean rate over earlier short intervals,Equal weight per target,G4,Fifth to seventh most recent rates,0.012389120595669337,5.98424820206487,0.007597530280176991,4,74
+Simulated gaps,1,74,Point-specific mean rate over earlier short intervals,Equal weight per target,G5,Earlier rates at the same point,4.5682336965437045e-19,2.206568583625679e-16,-1.4329718419706543e-19,6,0
+Simulated gaps,1,74,Point-specific mean rate over earlier short intervals,Equal weight per target,G6,Spatial dependence and observation timing,7.87529084298382e-06,0.0038039580536763456,7.87529084298382e-06,5,1
+Simulated gaps,1,74,Point-specific mean rate over earlier short intervals,Equal weight per point,G1,Most recent observed rate,0.1611577667857186,64.45902454669267,-0.14450502496901765,1,74
+Simulated gaps,1,74,Point-specific mean rate over earlier short intervals,Equal weight per point,G2,Second most recent observed rate,0.04031453155506339,16.124791444594102,-0.03507058498217354,2,74
+Simulated gaps,1,74,Point-specific mean rate over earlier short intervals,Equal weight per point,G3,Third and fourth most recent rates,0.03232147185975023,12.927770032722385,-0.03066020422986604,3,74
+Simulated gaps,1,74,Point-specific mean rate over earlier short intervals,Equal weight per point,G4,Fifth to seventh most recent rates,0.016218464857398997,6.486975125082195,0.01231909603730811,4,74
+Simulated gaps,1,74,Point-specific mean rate over earlier short intervals,Equal weight per point,G5,Earlier rates at the same point,3.1300860513355015e-19,1.251955134651165e-16,-9.81851076905819e-20,6,0
+Simulated gaps,1,74,Point-specific mean rate over earlier short intervals,Equal weight per point,G6,Spatial dependence and observation timing,3.5973550764247076e-06,0.0014388509086425147,3.5973550764247076e-06,5,1
+Simulated gaps,3,61,Point-specific mean rate over earlier short intervals,Equal weight per target,G1,Most recent observed rate,0.4174195348906327,74.5776472125654,-0.32020914962847347,1,61
+Simulated gaps,3,61,Point-specific mean rate over earlier short intervals,Equal weight per target,G2,Second most recent observed rate,0.06209782503461368,11.094616569184812,-0.03087075290608491,2,61
+Simulated gaps,3,61,Point-specific mean rate over earlier short intervals,Equal weight per target,G3,Third and fourth most recent rates,0.04312308345317888,7.704522274770426,-0.03542051246553639,3,61
+Simulated gaps,3,61,Point-specific mean rate over earlier short intervals,Equal weight per target,G4,Fifth to seventh most recent rates,0.03705170306825832,6.619788028783282,0.018434368817438505,4,61
+Simulated gaps,3,61,Point-specific mean rate over earlier short intervals,Equal weight per target,G5,Earlier rates at the same point,1.205269440212374e-18,2.1533769168660378e-16,1.205269440212374e-18,6,0
+Simulated gaps,3,61,Point-specific mean rate over earlier short intervals,Equal weight per target,G6,Spatial dependence and observation timing,1.917523242503362e-05,0.003425914696080971,1.917523242503362e-05,5,2
+Simulated gaps,3,61,Point-specific mean rate over earlier short intervals,Equal weight per point,G1,Most recent observed rate,0.5356483898936915,70.06257289493976,-0.47555041138532106,1,61
+Simulated gaps,3,61,Point-specific mean rate over earlier short intervals,Equal weight per point,G2,Second most recent observed rate,0.11249032045375972,14.713684247853081,-0.08997718995602544,2,61
+Simulated gaps,3,61,Point-specific mean rate over earlier short intervals,Equal weight per point,G3,Third and fourth most recent rates,0.07165648804975037,9.372636998642724,-0.06661868637715289,3,61
+Simulated gaps,3,61,Point-specific mean rate over earlier short intervals,Equal weight per point,G4,Fifth to seventh most recent rates,0.044723546898992494,5.849820187740702,0.028339626432763367,4,61
+Simulated gaps,3,61,Point-specific mean rate over earlier short intervals,Equal weight per point,G5,Earlier rates at the same point,9.548238422461663e-19,1.2489053698541952e-16,9.548238422461663e-19,6,0
+Simulated gaps,3,61,Point-specific mean rate over earlier short intervals,Equal weight per point,G6,Spatial dependence and observation timing,9.829320822916395e-06,0.001285670823728243,9.829320822916395e-06,5,2
+Daily monitoring,1,98,Point-specific mean rate over earlier short intervals,Equal weight per target,G1,Most recent observed rate,0.09629818155818538,45.58210119707125,-0.02780799194309358,1,98
+Daily monitoring,1,98,Point-specific mean rate over earlier short intervals,Equal weight per target,G2,Second most recent observed rate,0.051909708076601134,24.57111368430545,-0.03831639416658527,2,98
+Daily monitoring,1,98,Point-specific mean rate over earlier short intervals,Equal weight per target,G3,Third and fourth most recent rates,0.04977598237944578,23.5611288737848,-0.04112894195488683,3,98
+Daily monitoring,1,98,Point-specific mean rate over earlier short intervals,Equal weight per target,G4,Fifth to seventh most recent rates,0.013279275206310382,6.285656244838494,0.006924299578437379,4,98
+Daily monitoring,1,98,Point-specific mean rate over earlier short intervals,Equal weight per target,G5,Earlier rates at the same point,0.0,0.0,0.0,5,0
+Daily monitoring,1,98,Point-specific mean rate over earlier short intervals,Equal weight per target,G6,Spatial dependence and observation timing,0.0,0.0,0.0,5,0
+Daily monitoring,1,98,Point-specific mean rate over earlier short intervals,Equal weight per point,G1,Most recent observed rate,0.09820090846764508,42.00268152874652,-0.04519545699250142,1,98
+Daily monitoring,1,98,Point-specific mean rate over earlier short intervals,Equal weight per point,G2,Second most recent observed rate,0.060383557994830715,25.827371616069247,-0.05210918757236817,2,98
+Daily monitoring,1,98,Point-specific mean rate over earlier short intervals,Equal weight per point,G3,Third and fourth most recent rates,0.06037614535170954,25.82420106608999,-0.05572035025348508,3,98
+Daily monitoring,1,98,Point-specific mean rate over earlier short intervals,Equal weight per point,G4,Fifth to seventh most recent rates,0.014836148043721928,6.345745789094242,0.009330782636757743,4,98
+Daily monitoring,1,98,Point-specific mean rate over earlier short intervals,Equal weight per point,G5,Earlier rates at the same point,0.0,0.0,0.0,5,0
+Daily monitoring,1,98,Point-specific mean rate over earlier short intervals,Equal weight per point,G6,Spatial dependence and observation timing,0.0,0.0,0.0,5,0
+Daily monitoring,3,76,Point-specific mean rate over earlier short intervals,Equal weight per target,G1,Most recent observed rate,0.21956467492916665,37.84524648217847,-0.14150015698464458,1,76
+Daily monitoring,3,76,Point-specific mean rate over earlier short intervals,Equal weight per target,G2,Second most recent observed rate,0.147639013772716,25.447786026676333,-0.10155828413409476,3,76
+Daily monitoring,3,76,Point-specific mean rate over earlier short intervals,Equal weight per target,G3,Third and fourth most recent rates,0.16071195586682108,27.701102576609802,-0.12474814495998555,2,76
+Daily monitoring,3,76,Point-specific mean rate over earlier short intervals,Equal weight per target,G4,Fifth to seventh most recent rates,0.05224882874912995,9.005864914535413,0.025207013448458642,4,76
+Daily monitoring,3,76,Point-specific mean rate over earlier short intervals,Equal weight per target,G5,Earlier rates at the same point,0.0,0.0,0.0,5,0
+Daily monitoring,3,76,Point-specific mean rate over earlier short intervals,Equal weight per target,G6,Spatial dependence and observation timing,0.0,0.0,0.0,5,0
+Daily monitoring,3,76,Point-specific mean rate over earlier short intervals,Equal weight per point,G1,Most recent observed rate,0.24811913732263222,33.664810817508,-0.20645078188977203,1,76
+Daily monitoring,3,76,Point-specific mean rate over earlier short intervals,Equal weight per point,G2,Second most recent observed rate,0.19137269718927785,25.965452387237637,-0.16593542001505612,3,76
+Daily monitoring,3,76,Point-specific mean rate over earlier short intervals,Equal weight per point,G3,Third and fourth most recent rates,0.23226265836626048,31.513403352295278,-0.21535640211364135,2,76
+Daily monitoring,3,76,Point-specific mean rate over earlier short intervals,Equal weight per point,G4,Fifth to seventh most recent rates,0.06527367183557069,8.856333442959093,0.04633009277207398,4,76
+Daily monitoring,3,76,Point-specific mean rate over earlier short intervals,Equal weight per point,G5,Earlier rates at the same point,0.0,0.0,0.0,5,0
+Daily monitoring,3,76,Point-specific mean rate over earlier short intervals,Equal weight per point,G6,Spatial dependence and observation timing,0.0,0.0,0.0,5,0
+Resumed monitoring,1,19,Point-specific mean rate over earlier short intervals,Equal weight per target,G1,Most recent observed rate,0.07020889499657045,19.27336198956553,-0.06428232026713925,2,19
+Resumed monitoring,1,19,Point-specific mean rate over earlier short intervals,Equal weight per target,G2,Second most recent observed rate,0.02493970992440323,6.846312811379002,-0.020532807455018016,4,19
+Resumed monitoring,1,19,Point-specific mean rate over earlier short intervals,Equal weight per target,G3,Third and fourth most recent rates,0.027303099043253853,7.495097470531286,-0.01000572369724163,3,19
+Resumed monitoring,1,19,Point-specific mean rate over earlier short intervals,Equal weight per target,G4,Fifth to seventh most recent rates,0.013578042350227337,3.7273699484711416,-0.00017044967562181192,5,19
+Resumed monitoring,1,19,Point-specific mean rate over earlier short intervals,Equal weight per target,G5,Earlier rates at the same point,0.0008425565710178163,0.23129402322464535,-0.0008425565710178163,6,3
+Resumed monitoring,1,19,Point-specific mean rate over earlier short intervals,Equal weight per target,G6,Spatial dependence and observation timing,0.22740713644940347,62.426563756828386,0.1889455506003663,1,17
+Resumed monitoring,1,19,Point-specific mean rate over earlier short intervals,Equal weight per point,G1,Most recent observed rate,0.0676695720443836,18.897016641752117,-0.06203932605142397,2,19
+Resumed monitoring,1,19,Point-specific mean rate over earlier short intervals,Equal weight per point,G2,Second most recent observed rate,0.029271837027290932,8.174285350534925,-0.02508527968137498,3,19
+Resumed monitoring,1,19,Point-specific mean rate over earlier short intervals,Equal weight per point,G3,Third and fourth most recent rates,0.029001178977865628,8.098702935725806,-0.012568672399154018,4,19
+Resumed monitoring,1,19,Point-specific mean rate over earlier short intervals,Equal weight per point,G4,Fifth to seventh most recent rates,0.01290181554195903,3.60288702351046,-0.00016460250108378261,5,19
+Resumed monitoring,1,19,Point-specific mean rate over earlier short intervals,Equal weight per point,G5,Earlier rates at the same point,0.0013076902362838278,0.36517807650836526,-0.0013076902362838278,6,3
+Resumed monitoring,1,19,Point-specific mean rate over earlier short intervals,Equal weight per point,G6,Spatial dependence and observation timing,0.21794449531777924,60.86192997196833,0.17759055737950205,1,17
+Resumed monitoring,3,3,Point-specific mean rate over earlier short intervals,Equal weight per target,G1,Most recent observed rate,0.3155180883672976,55.10397786107763,-0.3155180883672976,1,3
+Resumed monitoring,3,3,Point-specific mean rate over earlier short intervals,Equal weight per target,G2,Second most recent observed rate,0.06398974520797827,11.175554217898528,0.028187563228051476,3,3
+Resumed monitoring,3,3,Point-specific mean rate over earlier short intervals,Equal weight per target,G3,Third and fourth most recent rates,0.10816936924634098,18.891349649844344,-0.10816936924634098,2,3
+Resumed monitoring,3,3,Point-specific mean rate over earlier short intervals,Equal weight per target,G4,Fifth to seventh most recent rates,0.03161038348419318,5.520627615065421,-0.019982937551855085,5,3
+Resumed monitoring,3,3,Point-specific mean rate over earlier short intervals,Equal weight per target,G5,Earlier rates at the same point,0.052823694587428,9.225447935959457,-0.052823694587428,4,1
+Resumed monitoring,3,3,Point-specific mean rate over earlier short intervals,Equal weight per target,G6,Spatial dependence and observation timing,0.00047549163114974643,0.083042720154611,0.00047549163114974643,6,1
+Resumed monitoring,3,3,Point-specific mean rate over earlier short intervals,Equal weight per point,G1,Most recent observed rate,0.3155180883672976,55.10397786107763,-0.3155180883672976,1,3
+Resumed monitoring,3,3,Point-specific mean rate over earlier short intervals,Equal weight per point,G2,Second most recent observed rate,0.06398974520797827,11.175554217898528,0.028187563228051476,3,3
+Resumed monitoring,3,3,Point-specific mean rate over earlier short intervals,Equal weight per point,G3,Third and fourth most recent rates,0.10816936924634098,18.891349649844344,-0.10816936924634098,2,3
+Resumed monitoring,3,3,Point-specific mean rate over earlier short intervals,Equal weight per point,G4,Fifth to seventh most recent rates,0.03161038348419318,5.520627615065421,-0.019982937551855085,5,3
+Resumed monitoring,3,3,Point-specific mean rate over earlier short intervals,Equal weight per point,G5,Earlier rates at the same point,0.052823694587428,9.225447935959457,-0.052823694587428,4,1
+Resumed monitoring,3,3,Point-specific mean rate over earlier short intervals,Equal weight per point,G6,Spatial dependence and observation timing,0.00047549163114974643,0.083042720154611,0.00047549163114974643,6,1

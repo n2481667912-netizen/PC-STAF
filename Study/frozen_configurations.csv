@@ -1,0 +1,9 @@
+﻿model,config,criterion,latest_selection_target
+calendar_ols,all_anchor,0.2403329505990698,2026-03-03
+holt,8_anchor,0.2752433037269503,2026-03-03
+llt,8_anchor,0.375651767406747,2026-03-03
+GPR,"('all', 'rbf', 28.0, 0.1)",0.2618437496431665,2026-03-03
+ridge,"{""config"": ""ridge_022"", ""family"": ""ridge"", ""scope"": ""pooled"", ""view"": ""gap_features"", ""parameters"": {""alpha"": 100.0}}",0.1604542819651891,2026-03-03
+svr,"{""config"": ""svr_040"", ""family"": ""svr"", ""scope"": ""pooled"", ""view"": ""basic"", ""parameters"": {""C"": 10.0, ""epsilon"": 0.01}}",0.1495526069500887,2026-03-03
+extra_trees,"{""config"": ""extra_trees_066"", ""family"": ""extra_trees"", ""scope"": ""pooled"", ""view"": ""gap_features"", ""parameters"": {""max_depth"": 3, ""min_samples_leaf"": 1}}",0.1426027020281741,2026-03-03
+random_forest,"{""config"": ""random_forest_092"", ""family"": ""random_forest"", ""scope"": ""pooled"", ""view"": ""gap_features"", ""parameters"": {""max_depth"": 3, ""min_samples_leaf"": 5}}",0.1652630774833285,2026-03-03

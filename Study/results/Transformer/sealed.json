@@ -1,0 +1,78 @@
+{
+  "start": "2026-12-21T14:58:28.193297+08:00",
+  "model": "Transformer",
+  "script": "efe439972f88e904a06660f3ee47dd1e4d1e57f60a38d1e56d709e02d1895461",
+  "training_source_sha256": "e60264d968799b75587553461d8e083e4878aeacbabe218bb9f01e33b8713bd5",
+  "inputmanifest": "8ea784a8161cf748024601f08958f78878b5e326721ec8d29d104154ce144a65",
+  "python": "3.12.10",
+  "numpy": "1.26.4",
+  "params": {
+    "seeds": [
+      42,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "epochs": 200,
+    "device": "cpu",
+    "dtype": "float64",
+    "input_channels": [
+      "mm/day",
+      "log1p(interval_days)"
+    ],
+    "steps": 7,
+    "target": "Standardize daily displacement, invert scaling and multiply by the horizon (1 or 3 days).",
+    "loss": "Half weighted squared error, zero weight for missing labels, equal weights across point and horizon groups.",
+    "optimizer": "Adam betas=(0.9,0.999),eps=1e-8,full batch",
+    "lr": 0.01,
+    "L2_on_matrices": 0.01,
+    "LSTM": "1 layer, 4 hidden units, final hidden vector, linear head 4->2",
+    "Transformer": "linear 2->8, fixed sinusoidal positions, one post-norm encoder layer, 2 heads, FFN 16, ReLU, dropout=0, final input token, linear 8->2. All tokens observed at issue time.",
+    "selection": "Fixed settings across all seeds."
+  },
+  "n_train": 105,
+  "n_targets": [
+    102,
+    86
+  ],
+  "max_target_date": "2026-03-19",
+  "mu": [
+    0.26716178200603513,
+    0.784917031600893
+  ],
+  "sd": [
+    0.24724571758973993,
+    0.40173245767250665
+  ],
+  "center": [
+    0.1980392156862746,
+    0.18527131782945738
+  ],
+  "scale": [
+    0.19096267583004065,
+    0.1563971499276712
+  ],
+  "torch": "2.8.0+cu128",
+  "parameters": 642,
+  "training_complete": "2026-12-21T14:58:36.219452+08:00",
+  "end": "2026-12-21T14:58:36.447982+08:00",
+  "issued": "801123127ac651efc597bbb2eb68d4f1c9a9bc9c8d58d41e92dab3394e3d9a77",
+  "keys": "f902f8bf32889be4f579c9d00ea12180cc6e389ef444e2ac57846792854d6146",
+  "issued_shape": [
+    10,
+    794,
+    2
+  ],
+  "alarm_shape": [
+    10,
+    100,
+    24,
+    2
+  ]
+}

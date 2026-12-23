@@ -1,0 +1,178 @@
+{
+  "start": "2026-12-19T17:40:53.597698+08:00",
+  "end": "2026-12-19T17:41:06.908254+08:00",
+  "model_count": 11,
+  "seeds": [
+    42,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "train_until": "2026-03-19",
+  "n1": 102,
+  "n3": 86,
+  "rows": 2400,
+  "series": [
+    {
+      "model": "GPR",
+      "seed": -1
+    },
+    {
+      "model": "calendar_ols",
+      "seed": -1
+    },
+    {
+      "model": "extra_trees",
+      "seed": 0
+    },
+    {
+      "model": "extra_trees",
+      "seed": 1
+    },
+    {
+      "model": "extra_trees",
+      "seed": 2
+    },
+    {
+      "model": "extra_trees",
+      "seed": 3
+    },
+    {
+      "model": "extra_trees",
+      "seed": 4
+    },
+    {
+      "model": "extra_trees",
+      "seed": 5
+    },
+    {
+      "model": "extra_trees",
+      "seed": 6
+    },
+    {
+      "model": "extra_trees",
+      "seed": 7
+    },
+    {
+      "model": "extra_trees",
+      "seed": 8
+    },
+    {
+      "model": "extra_trees",
+      "seed": 42
+    },
+    {
+      "model": "holt",
+      "seed": -1
+    },
+    {
+      "model": "last_rate",
+      "seed": -1
+    },
+    {
+      "model": "llt",
+      "seed": -1
+    },
+    {
+      "model": "mean3",
+      "seed": -1
+    },
+    {
+      "model": "random_forest",
+      "seed": 0
+    },
+    {
+      "model": "random_forest",
+      "seed": 1
+    },
+    {
+      "model": "random_forest",
+      "seed": 2
+    },
+    {
+      "model": "random_forest",
+      "seed": 3
+    },
+    {
+      "model": "random_forest",
+      "seed": 4
+    },
+    {
+      "model": "random_forest",
+      "seed": 5
+    },
+    {
+      "model": "random_forest",
+      "seed": 6
+    },
+    {
+      "model": "random_forest",
+      "seed": 7
+    },
+    {
+      "model": "random_forest",
+      "seed": 8
+    },
+    {
+      "model": "random_forest",
+      "seed": 42
+    },
+    {
+      "model": "ridge",
+      "seed": -1
+    },
+    {
+      "model": "svr",
+      "seed": -1
+    },
+    {
+      "model": "GRU-gap",
+      "seed": 42
+    },
+    {
+      "model": "GRU-gap",
+      "seed": 0
+    },
+    {
+      "model": "GRU-gap",
+      "seed": 1
+    },
+    {
+      "model": "GRU-gap",
+      "seed": 2
+    },
+    {
+      "model": "GRU-gap",
+      "seed": 3
+    },
+    {
+      "model": "GRU-gap",
+      "seed": 4
+    },
+    {
+      "model": "GRU-gap",
+      "seed": 5
+    },
+    {
+      "model": "GRU-gap",
+      "seed": 6
+    },
+    {
+      "model": "GRU-gap",
+      "seed": 7
+    },
+    {
+      "model": "GRU-gap",
+      "seed": 8
+    }
+  ],
+  "sha": "f31d0efbf349a18bcebaa9f548caa60c58a3457705f7cea167677101db049fa1",
+  "daily": "b7b41c4fadcc41b4b1af9659bfeffa6bca2b673854464cfe45b03caa5edcd27d",
+  "lock": "c76ed60a13ba3b659b467c186929caa118139277bda76b8bfd62a84103467f6a"
+}

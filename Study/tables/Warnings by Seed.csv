@@ -1,0 +1,119 @@
+﻿Warning criterion,Model,Seed,Hits,False alarms,Misses,F1,Lead time (days)
+Cumulative displacement,PC-STAF,-1,50,4,0,0.9615384615384616,1.74
+Cumulative displacement,GPR,-1,1,23,49,0.02702702702702703,3.0
+Cumulative displacement,Calendar OLS,-1,16,6,34,0.4444444444444444,1.125
+Cumulative displacement,ET,0,14,3,36,0.417910447761194,1.0
+Cumulative displacement,ET,1,15,3,35,0.4411764705882353,1.0
+Cumulative displacement,ET,2,15,3,35,0.4411764705882353,1.0
+Cumulative displacement,ET,3,13,3,37,0.3939393939393939,1.0
+Cumulative displacement,ET,4,15,3,35,0.4411764705882353,1.0
+Cumulative displacement,ET,5,15,3,35,0.4411764705882353,1.0
+Cumulative displacement,ET,6,15,3,35,0.4411764705882353,1.0
+Cumulative displacement,ET,7,13,3,37,0.3939393939393939,1.0
+Cumulative displacement,ET,8,15,3,35,0.4411764705882353,1.0
+Cumulative displacement,ET,42,15,3,35,0.4411764705882353,1.0
+Cumulative displacement,Holt,-1,50,30,0,0.7692307692307693,2.58
+Cumulative displacement,Last Rate,-1,50,14,0,0.8771929824561403,2.58
+Cumulative displacement,LLT,-1,50,13,0,0.8849557522123894,2.5
+Cumulative displacement,Mean-3,-1,50,27,0,0.7874015748031497,2.6
+Cumulative displacement,RF,0,15,3,35,0.4411764705882353,1.0
+Cumulative displacement,RF,1,15,3,35,0.4411764705882353,1.0
+Cumulative displacement,RF,2,15,3,35,0.4411764705882353,1.0
+Cumulative displacement,RF,3,15,3,35,0.4411764705882353,1.0
+Cumulative displacement,RF,4,15,3,35,0.4411764705882353,1.0
+Cumulative displacement,RF,5,15,3,35,0.4411764705882353,1.0
+Cumulative displacement,RF,6,15,3,35,0.4411764705882353,1.0
+Cumulative displacement,RF,7,15,2,35,0.44776119402985076,1.0
+Cumulative displacement,RF,8,15,3,35,0.4411764705882353,1.0
+Cumulative displacement,RF,42,15,3,35,0.4411764705882353,1.0
+Cumulative displacement,Ridge,-1,45,5,5,0.9,1.1111111111111112
+Cumulative displacement,SVR,-1,9,2,41,0.29508196721311475,1.0
+Cumulative displacement,GRU-gap,42,22,3,28,0.5866666666666667,1.0454545454545454
+Cumulative displacement,GRU-gap,0,22,3,28,0.5866666666666667,1.0454545454545454
+Cumulative displacement,GRU-gap,1,20,3,30,0.547945205479452,1.05
+Cumulative displacement,GRU-gap,2,20,3,30,0.547945205479452,1.05
+Cumulative displacement,GRU-gap,3,22,3,28,0.5866666666666667,1.0454545454545454
+Cumulative displacement,GRU-gap,4,22,4,28,0.5789473684210527,1.0454545454545454
+Cumulative displacement,GRU-gap,5,20,3,30,0.547945205479452,1.05
+Cumulative displacement,GRU-gap,6,22,3,28,0.5866666666666667,1.0454545454545454
+Cumulative displacement,GRU-gap,7,21,2,29,0.5753424657534246,1.0476190476190477
+Cumulative displacement,GRU-gap,8,14,3,36,0.417910447761194,1.0714285714285714
+Cumulative displacement,LSTM,42,21,3,29,0.5675675675675675,1.0476190476190477
+Cumulative displacement,LSTM,0,21,3,29,0.5675675675675675,1.0476190476190477
+Cumulative displacement,LSTM,1,22,3,28,0.5866666666666667,1.0
+Cumulative displacement,LSTM,2,20,3,30,0.547945205479452,1.0
+Cumulative displacement,LSTM,3,20,3,30,0.547945205479452,1.0
+Cumulative displacement,LSTM,4,22,3,28,0.5866666666666667,1.0
+Cumulative displacement,LSTM,5,20,5,30,0.5333333333333333,1.0
+Cumulative displacement,LSTM,6,22,4,28,0.5789473684210527,1.0
+Cumulative displacement,LSTM,7,23,4,27,0.5974025974025974,1.0
+Cumulative displacement,LSTM,8,22,3,28,0.5866666666666667,1.0
+Cumulative displacement,Transformer,42,10,3,40,0.31746031746031744,1.0
+Cumulative displacement,Transformer,0,12,4,38,0.36363636363636365,1.0
+Cumulative displacement,Transformer,1,12,3,38,0.36923076923076925,1.0
+Cumulative displacement,Transformer,2,11,3,39,0.34375,1.0
+Cumulative displacement,Transformer,3,16,3,34,0.463768115942029,1.0
+Cumulative displacement,Transformer,4,12,3,38,0.36923076923076925,1.0
+Cumulative displacement,Transformer,5,16,3,34,0.463768115942029,1.0625
+Cumulative displacement,Transformer,6,12,3,38,0.36923076923076925,1.0
+Cumulative displacement,Transformer,7,16,3,34,0.463768115942029,1.0
+Cumulative displacement,Transformer,8,12,4,38,0.36363636363636365,1.0
+Sustained deformation rate,PC-STAF,-1,46,7,4,0.8932038834951457,1.0
+Sustained deformation rate,GPR,-1,0,0,50,0.0,
+Sustained deformation rate,Calendar OLS,-1,0,0,50,0.0,
+Sustained deformation rate,ET,0,0,0,50,0.0,
+Sustained deformation rate,ET,1,0,0,50,0.0,
+Sustained deformation rate,ET,2,0,0,50,0.0,
+Sustained deformation rate,ET,3,0,0,50,0.0,
+Sustained deformation rate,ET,4,0,0,50,0.0,
+Sustained deformation rate,ET,5,0,0,50,0.0,
+Sustained deformation rate,ET,6,0,0,50,0.0,
+Sustained deformation rate,ET,7,0,0,50,0.0,
+Sustained deformation rate,ET,8,0,0,50,0.0,
+Sustained deformation rate,ET,42,0,0,50,0.0,
+Sustained deformation rate,Holt,-1,50,17,0,0.8547008547008547,1.0
+Sustained deformation rate,Last Rate,-1,50,17,0,0.8547008547008547,1.0
+Sustained deformation rate,LLT,-1,50,17,0,0.8547008547008547,1.0
+Sustained deformation rate,Mean-3,-1,50,17,0,0.8547008547008547,1.0
+Sustained deformation rate,RF,0,0,0,50,0.0,
+Sustained deformation rate,RF,1,0,0,50,0.0,
+Sustained deformation rate,RF,2,0,0,50,0.0,
+Sustained deformation rate,RF,3,0,0,50,0.0,
+Sustained deformation rate,RF,4,0,0,50,0.0,
+Sustained deformation rate,RF,5,0,0,50,0.0,
+Sustained deformation rate,RF,6,0,0,50,0.0,
+Sustained deformation rate,RF,7,0,0,50,0.0,
+Sustained deformation rate,RF,8,0,0,50,0.0,
+Sustained deformation rate,RF,42,0,0,50,0.0,
+Sustained deformation rate,Ridge,-1,0,0,50,0.0,
+Sustained deformation rate,SVR,-1,0,0,50,0.0,
+Sustained deformation rate,GRU-gap,42,0,0,50,0.0,
+Sustained deformation rate,GRU-gap,0,0,0,50,0.0,
+Sustained deformation rate,GRU-gap,1,0,0,50,0.0,
+Sustained deformation rate,GRU-gap,2,0,0,50,0.0,
+Sustained deformation rate,GRU-gap,3,0,0,50,0.0,
+Sustained deformation rate,GRU-gap,4,0,0,50,0.0,
+Sustained deformation rate,GRU-gap,5,0,0,50,0.0,
+Sustained deformation rate,GRU-gap,6,0,0,50,0.0,
+Sustained deformation rate,GRU-gap,7,0,0,50,0.0,
+Sustained deformation rate,GRU-gap,8,0,0,50,0.0,
+Sustained deformation rate,LSTM,42,0,0,50,0.0,
+Sustained deformation rate,LSTM,0,0,0,50,0.0,
+Sustained deformation rate,LSTM,1,0,0,50,0.0,
+Sustained deformation rate,LSTM,2,0,0,50,0.0,
+Sustained deformation rate,LSTM,3,0,0,50,0.0,
+Sustained deformation rate,LSTM,4,0,0,50,0.0,
+Sustained deformation rate,LSTM,5,0,0,50,0.0,
+Sustained deformation rate,LSTM,6,0,0,50,0.0,
+Sustained deformation rate,LSTM,7,0,0,50,0.0,
+Sustained deformation rate,LSTM,8,0,0,50,0.0,
+Sustained deformation rate,Transformer,42,0,0,50,0.0,
+Sustained deformation rate,Transformer,0,0,0,50,0.0,
+Sustained deformation rate,Transformer,1,0,0,50,0.0,
+Sustained deformation rate,Transformer,2,0,0,50,0.0,
+Sustained deformation rate,Transformer,3,0,0,50,0.0,
+Sustained deformation rate,Transformer,4,0,0,50,0.0,
+Sustained deformation rate,Transformer,5,0,0,50,0.0,
+Sustained deformation rate,Transformer,6,0,0,50,0.0,
+Sustained deformation rate,Transformer,7,0,0,50,0.0,
+Sustained deformation rate,Transformer,8,0,0,50,0.0,

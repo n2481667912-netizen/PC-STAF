@@ -47,10 +47,10 @@ def predict(
     t = np.asarray(dates, dtype="datetime64[D]")
     y = np.asarray(values, dtype=float)
     if t.ndim != 1 or y.ndim != 1 or len(t) != len(y):
-        raise ValueError("dates and values must be matching 1D arrays")
+        raise ValueError("Dates and displacement measurements must be one-dimensional arrays of equal length.")
     if len(y) < 8:
         raise ValueError(
-            "at least 8 actual measurements are required by the evaluated protocol"
+            "State estimation requires at least eight observed displacements."
         )
     if (
         np.isnat(t).any()
@@ -58,16 +58,16 @@ def predict(
         or np.any(np.diff(t) <= np.timedelta64(0, "D"))
     ):
         raise ValueError(
-            "finite measurements and strictly increasing distinct dates are required"
+            "Measurements must be finite and observation dates must be strictly increasing."
         )
     if (
         window < 4
         or background_variance <= 0
         or (not 0 < observation_variance_floor <= 1)
     ):
-        raise ValueError("invalid model settings")
+        raise ValueError("Invalid state estimation window or variance parameter.")
     if not taus or any((tau <= 0 for tau in taus)) or any((h <= 0 for h in horizons)):
-        raise ValueError("positive damping scales and horizons are required")
+        raise ValueError("Decay timescales and forecast horizons must be positive.")
     input_n = len(y)
     t = t[-window:]
     y = y[-window:]

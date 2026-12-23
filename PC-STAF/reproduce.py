@@ -150,7 +150,7 @@ def summarize(rows):
 
 def main():
     parser = argparse.ArgumentParser(
-        description="Reproduce the PC-STAF rows of Tables 3-6 from rear.csv. Results are written to results/."
+        description="Reproduce the PC-STAF forecasts and metrics from rear.csv."
     )
     parser.add_argument(
         "--workers",
@@ -183,7 +183,7 @@ def main():
     folder.mkdir(exist_ok=True)
     rows.to_csv(folder / "predictions.csv", index=False)
     summary.to_csv(folder / "metrics.csv", index=False)
-    print(summary.to_string(index=False))
+    print(summary.to_string(index=False, float_format=str))
     print(f"Results saved in {folder}")
 
 
