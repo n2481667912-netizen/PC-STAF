@@ -1,6 +1,6 @@
 # PC-STAF
 
-**A physically constrained spatiotemporal adaptive forecasting framework for excavation-induced horizontal displacement under intermittent monitoring**
+**Physically constrained spatiotemporal adaptive forecasting framework for horizontal displacement in intermittently monitored foundation pits**
 
 The physically constrained spatiotemporal adaptive forecasting framework (PC-STAF) predicts horizontal displacement increments at forecast horizons of 1 and 3 calendar days. It combines dual-rate state estimation, gap-aware deformation rate correction and soft physical constraints across forecast horizons.
 
@@ -70,6 +70,12 @@ Each forecast origin is defined by a monitoring point, a monitoring segment and 
 
 **Configuration.** The PC-STAF reference configuration uses the eight most recent valid observations, equal weights for decay timescales of 1, 3, 7 and 14 days, and a soft constraint weight of 1,000. The short-term reference rate uses the four most recent qualifying intervals of at most three days. The rate threshold coefficient is 0.5. See [model.py](PC-STAF/pcstaf/model.py) and [fitting.py](PC-STAF/pcstaf/fitting.py). The baseline settings are in `Study/frozen_configurations.csv`, `Study/baselines.py` and `Study/train.py`.
 
+### Post-gap rate correction
+
+[Equation (24) and supplementary equations (S13) and (S14)](PC-STAF/pcstaf/rate_update.py) update the three-day forecast after the soft constraints in Eq. (23) have been applied. The one-day prediction is preserved. The two horizons remain 1 and 3 calendar days. For an eligible gap, the three-day increment equals the first-day increment plus twice the estimated mean daily increment over days 2 and 3. Equation (25) adds the resulting increment to the measured displacement at the forecast origin.
+
+The rate calculation uses the current and preceding interval rates, four earlier short intervals, the lag of the most recent qualifying short interval, and daily monitoring report coverage. Growth above the projected first-day rate is allowed only with a positive local spatial correction, complete coverage and an interval of at most three days. Ineligible forecasts retain both increments from Eq. (23). The same update is called by the main predictor, the supplementary experiments and the grouped SHAP calculation. The ablation without gap-aware rate correction omits this update.
+
 ## Reference results
 
 The following values correspond to `Model = PC-STAF` in [Model Comparison.csv](Study/tables/Model%20Comparison.csv). The table reports increment-based R² and root mean square error (RMSE) to three decimal places.
@@ -77,11 +83,17 @@ The following values correspond to `Model = PC-STAF` in [Model Comparison.csv](S
 | Scenario | Horizon | Scored records | Distinct targets | Increment R² | RMSE (mm) |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | All observed origins | 1 day | 117 | 117 | 0.643 | 0.147 |
-| All observed origins | 3 days | 79 | 79 | 0.674 | 0.276 |
+| All observed origins | 3 days | 79 | 79 | 0.675 | 0.276 |
 | Common origins | 1 day | 71 | 71 | 0.604 | 0.138 |
 | Common origins | 3 days | 71 | 71 | 0.702 | 0.276 |
 | Simulated gaps | 1 day | 502 | 74 | 0.511 | 0.124 |
 | Simulated gaps | 3 days | 430 | 61 | 0.518 | 0.282 |
+| Daily monitoring | 1 day | 98 | 98 | 0.565 | 0.150 |
+| Daily monitoring | 3 days | 76 | 76 | 0.674 | 0.281 |
+| Resumed monitoring | 1 day | 19 | 19 | 0.670 | 0.131 |
+| Resumed monitoring | 3 days | 3 | 3 | 0.153 | 0.075 |
+
+The last four rows partition the observed origins by the most recent observation interval. The three scored 3-day forecasts following resumption were issued on 9 April 2026. Their RMSE is 39.55% below LLT and 29.31% below the variant without gap-aware rate correction. These two comparisons use different denominators.
 
 The analysis groups paired differences in squared error by forecast origin date. After Holm correction within each scenario and horizon, PC-STAF has a significantly lower mean squared error (MSE) than the corresponding baseline in 57 of 78 comparisons at the 0.05 significance level. In the simulated warning evaluation, PC-STAF achieves F1 scores of 0.962 for cumulative displacement and 0.893 for sustained deformation rate.
 
@@ -94,16 +106,18 @@ All links in the next two tables point to [Study/tables/](Study/tables/). The fi
 | Manuscript location | Result files | What to select |
 | --- | --- | --- |
 | Tables 3–5 | [Model Comparison.csv](Study/tables/Model%20Comparison.csv), [RMSE Reductions.csv](Study/tables/RMSE%20Reductions.csv) | Select `All observed origins`, `Common origins` or `Simulated gaps`, respectively. Split by `Horizon (days)`. |
-| Table 6 | [Model Comparison.csv](Study/tables/Model%20Comparison.csv) | Select `Daily monitoring` and `Resumed monitoring`. Compare PC-STAF with the baseline having the lowest RMSE in each group and horizon. |
+| Table 6 | [Model Comparison.csv](Study/tables/Model%20Comparison.csv) | Select `Daily monitoring` and `Resumed monitoring`. For each group and horizon, compare PC-STAF with the baseline with the highest increment-based R². |
 | Table 7 | [Module Ablation.csv](Study/tables/Module%20Ablation.csv) | The full model and 14 variants at each horizon. [Structural Ablation.csv](Study/tables/Structural%20Ablation.csv) provides the wider set of comparisons by scope. |
 | Table 8 | [Input Ablation.csv](Study/tables/Input%20Ablation.csv) | Compare `full` with `G1` through `G6` at each horizon. |
-| Tables S7–S8 | [Sensitivity.csv](Study/tables/Sensitivity.csv), [Parameter Ranges.csv](Study/tables/Parameter%20Ranges.csv) | In `Sensitivity.csv`, use the first three scenarios listed above. For S7 select `Joint constraint weight`. For S8 use `base`, the four single timescales, the two unequal weighting schemes, the six short-interval and threshold variants, and the six noise and initialization variants. |
-| Table S9 | [Paired Tests.csv](Study/tables/Paired%20Tests.csv) | Use the two-sided and Holm-adjusted p-values by scenario, horizon and baseline. |
-| Table S10 | [Confidence Intervals.csv](Study/tables/Confidence%20Intervals.csv) | Read the lower and upper bounds of the 95% confidence intervals for MAE and RMSE. |
-| Table S11 | [Interval Calibration.csv](Study/tables/Interval%20Calibration.csv), [Interval Coverage.csv](Study/tables/Interval%20Coverage.csv), [Prediction Intervals.csv](Study/tables/Prediction%20Intervals.csv) | Select `Nominal coverage (%) = 95`. The first two files report calibration and coverage. The third lists individual predictions and bounds. |
+| Table S6 | [Paired Tests.csv](Study/tables/Paired%20Tests.csv) | Use the two-sided and Holm-adjusted p-values by scenario, horizon and baseline. |
+| Table S7 | [Confidence Intervals.csv](Study/tables/Confidence%20Intervals.csv) | Read the lower and upper bounds of the 95% confidence intervals for MAE and RMSE. |
+| Table S8 | [Interval Calibration.csv](Study/tables/Interval%20Calibration.csv), [Interval Coverage.csv](Study/tables/Interval%20Coverage.csv), [Prediction Intervals.csv](Study/tables/Prediction%20Intervals.csv) | Select `Nominal coverage (%) = 95`. The first two files report calibration and coverage. The third lists individual predictions and bounds. |
+| Table S9 | [Constraint Effects.csv](Study/tables/Constraint%20Effects.csv), [Common Origins.csv](Study/tables/Common%20Origins.csv) | Compare `L0` with `base` within each observed pattern and horizon. The second file gives the 71 individual origins. |
+| Table S10 | [Warning settings](Study/input/alarm/candidate.json), [score.py](Study/score.py) | The simulation inputs and the two decision rules are described in the supplementary table. See the function *warning* for their implementation. |
+| Table S11 | [model.py](PC-STAF/pcstaf/model.py), [fitting.py](PC-STAF/pcstaf/fitting.py), [rate_update.py](PC-STAF/pcstaf/rate_update.py) | State estimation, rate correction, cross-horizon constraints and the adaptive update. |
 | Table S12 | [Grouped SHAP.csv](Study/tables/Grouped%20SHAP.csv) | Select `Equal weight per target` and compare both backgrounds. Include the three main scenarios and `Resumed monitoring`. |
-| Table S13 | [Constraint Effects.csv](Study/tables/Constraint%20Effects.csv), [Common Origins.csv](Study/tables/Common%20Origins.csv) | Compare `L0` with `base` within each observed pattern and horizon. The second file gives the 71 individual origins. |
-| Tables S14–S15 | [Table S15.csv](Study/tables/Table%20S15.csv), [Warning Performance.csv](Study/tables/Warning%20Performance.csv) | S14 describes the simulation and decision rules. See `Study/input/alarm/candidate.json` and `warning()` in `Study/score.py`. Both CSVs contain results for the two warning criteria. |
+| Tables S13–S14 | [Sensitivity.csv](Study/tables/Sensitivity.csv), [Parameter Ranges.csv](Study/tables/Parameter%20Ranges.csv) | In `Sensitivity.csv`, use the first three scenarios listed above. For S13 select `Joint constraint weight`. For S14 use `base`, the four single timescales, the two unequal weighting schemes, the six short-interval and threshold variants, and the six noise and initialization variants. |
+| Table S15 | [Table S15.csv](Study/tables/Table%20S15.csv), [Warning Performance.csv](Study/tables/Warning%20Performance.csv) | S10 describes the simulation and decision rules. See `Study/input/alarm/candidate.json` and `warning()` in `Study/score.py`. Both CSVs contain results for the two warning criteria. |
 
 The remaining files support checks of the forecasts, site comparisons and repeated runs.
 
@@ -119,6 +133,8 @@ The remaining files support checks of the forecasts, site comparisons and repeat
 - [PC-STAF/pcstaf/](PC-STAF/pcstaf/) implements the forecasting model. [Study/experiments/](Study/experiments/) implements the additional analyses. `Study/reports.csv` lists 94 monitoring report dates used by the experiment scripts.
 - [Study/input/](Study/input/) holds the observation series, baseline predictions, target records, warning inputs and integrity manifest. In particular, `alarm/pc.npy` and `alarm/issued.npz` supply the PC-STAF and reference baseline forecasts for the warning evaluation.
 - [Study/results/](Study/results/) includes `GRU_replay/`, `LSTM/` and `Transformer/`. Keep these directories for the default run. They contain model-specific forecasts, input indices and verification records. The LSTM and Transformer directories also contain the weights for each seed.
+
+The baseline networks and weights are unchanged. In each archived model directory, the field *training_inputmanifest* records the original training manifest checksum. The field *inputmanifest* identifies the current evaluation package, including the revised PC-STAF reference outputs. In [paired.csv](Study/input/paired.csv), the *direction* column holds the final PC-STAF prediction. The *original* column and the rows labelled *Original weighting* in the input checks are retained for historical comparison. The manuscript metrics use the PC-STAF rows in the result tables.
 
 ## Optional retraining
 

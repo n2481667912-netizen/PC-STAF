@@ -1,0 +1,7 @@
+# Preserve the byte-level checksums used in the archived input and model manifests.
+*.csv -text
+*.json -text
+*.py -text
+*.npz binary
+*.npy binary
+*.pt binary

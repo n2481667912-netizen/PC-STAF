@@ -4,6 +4,7 @@ from datetime import date, timedelta
 import numpy as np
 from pcstaf.fitting import robust_state, TAUS as FIT_CLOCKS
 from pcstaf.model import H, project
+from pcstaf.rate_update import finish_forecast
 
 
 def physical(inc, lam, kind="full"):
@@ -78,6 +79,7 @@ def _prior(series, segment, left, pt, main):
         left=left,
         old_n=old_n,
         new_n=len(used),
+        lag=_days(used[-1][1], left) if len(used) == SHORT_N else 0,
         old_peak=peak if old_n == SHORT_N else 0.0,
         new_peak=peak,
         extra=int(len(used) > old_n),
@@ -153,6 +155,7 @@ def context(ds, y, own, others, point, segment, ledger, complete_through):
     return (
         dict(
             gap=g,
+            lag=info["lag"],
             net=moves[0],
             dt=dt,
             rate=rate,
@@ -365,7 +368,7 @@ def forecast(
         pre = state["fixed"] + state["share"] * source
     else:
         pre = state["old"]
-    inc = physical(pre, LAMBDA)
+    inc = finish_forecast(physical(pre, LAMBDA), z, state, w)
     return dict(
         origin=origin,
         increments={h: float(inc[i]) for i, h in enumerate((1, 3))},

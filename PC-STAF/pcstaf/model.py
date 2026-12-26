@@ -1,6 +1,7 @@
 from datetime import date, timedelta
 import numpy as np
 from .fitting import robust_state, TAUS as FIT_CLOCKS
+from .rate_update import finish_forecast
 
 H = np.array([1.0, 3.0])
 
@@ -62,7 +63,8 @@ def _prior(series, segment, left):
     used.reverse()
     rates = np.array([r for _, _, r in used], float)
     peak = max(0.0, float(rates.max())) if len(used) == SHORT_N else 0.0
-    return (rates, peak)
+    lag = _days(used[-1][1], left) if len(used) == SHORT_N else 0
+    return rates, peak, lag
 
 
 def _flanks(point, others, members, t):
@@ -100,7 +102,7 @@ def context(ds, y, own, others, point, segment, ledger, complete_through):
     rate = np.diff(y) / dt
     left, t = ds[-2:]
     g = int(dt[-1])
-    short, peak = _prior(own, segment, left)
+    short, peak, lag = _prior(own, segment, left)
     moves = [float(y[-1] - y[-2])]
     peaks = [peak]
     members = {point}
@@ -121,7 +123,7 @@ def context(ds, y, own, others, point, segment, ledger, complete_through):
             s = seq[t][0]
             if any((left < d < t and k == s for d, (k, _) in seq.items())):
                 continue
-            _, p = _prior(seq, s, left)
+            _, p, _ = _prior(seq, s, left)
             members.add(pt)
             moves.append(seq[t][1] - seq[left][1])
             peaks.append(p)
@@ -132,6 +134,7 @@ def context(ds, y, own, others, point, segment, ledger, complete_through):
         dt=dt,
         rate=rate,
         short=short,
+        lag=lag,
         peak=peak,
         paired=paired,
         moves=np.array(moves),
@@ -251,6 +254,8 @@ def decompose(raw, z):
         short=short_amp,
         share=residual,
         point=a,
+        local=loc,
+        edge=e,
     )
 
 
@@ -289,9 +294,12 @@ def recovery(history, z):
     return (w, rate, v / D)
 
 
-def forecast(records, point, segment, origin):
+def forecast(records, point, segment, origin, report_dates=None):
     x = records[records.date <= origin]
-    report_dates = set(x.loc[x.date < origin, "date"])
+    if report_dates is None:
+        report_dates = set(x.loc[x.date < origin, "date"])
+    else:
+        report_dates = {d for d in report_dates if d < origin}
     complete_through = (date.fromisoformat(origin) - timedelta(days=1)).isoformat()
     ds, y, z = prepare(x, point, segment, origin, report_dates, complete_through)
     state = decompose(fit(ds, y), z)
@@ -307,7 +315,7 @@ def forecast(records, point, segment, origin):
         pre = state["fixed"] + state["share"] * source
     else:
         pre = state["corrected"]
-    inc = physical(pre, LAMBDA)
+    inc = finish_forecast(physical(pre, LAMBDA), z, state, w)
     return dict(
         origin=origin,
         increments={h: float(inc[i]) for i, h in enumerate((1, 3))},

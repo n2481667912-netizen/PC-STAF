@@ -6,6 +6,7 @@ from math import factorial
 import itertools
 from observations import M, inputs
 from response import physical
+from pcstaf.rate_update import finish_forecast
 from pcstaf.state_space import transition
 from variants import to_raw
 from sensitivity import subsets, KEY
@@ -25,7 +26,7 @@ def dynamic(raw, history, c):
         )
     else:
         pre = state["old"]
-    return physical(pre, M.LAMBDA)
+    return finish_forecast(physical(pre, M.LAMBDA), c, state, w)
 
 
 def kernels(dt, pars):

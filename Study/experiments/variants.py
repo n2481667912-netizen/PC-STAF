@@ -3,6 +3,7 @@
 import numpy as np
 from observations import inputs, fit, day, M
 from response import physical
+from pcstaf.rate_update import final_increments
 from pcstaf.state_space import transition
 from refit import variant
 
@@ -146,6 +147,14 @@ def response(raw, z, long, weights=W, half=0.5, remove="", keep_short_ratio=Fals
     return pre, [a, s, loc, e, 0.0, w * share]
 
 
+def finish(pair, context, weights, count=4):
+    """Re-evaluate eligibility and rate weights for this variant."""
+    alpha, site, local, edge, _, long_share = weights
+    own = (1 - site - local) * (1 - edge)
+    short_share = (own - long_share) * alpha
+    return final_increments(pair, context, local, edge, short_share, count)
+
+
 def job(a):
     x, own, ds, y, kw = inputs(a)
     f = fit(a)
@@ -165,15 +174,16 @@ def job(a):
     state = M.decompose(raw, z)
     expected = np.array([state[k] for k in ("point", "site", "local", "edge", "once")])
     assert np.max(abs(np.array(act[:5]) - expected)) < 1.0e-11
-    base = physical(pre, M.LAMBDA)
+    base = finish(physical(pre, M.LAMBDA), z, act)
     v = {"base": base, "M3_off": physical(raw.mean(0), 1000.0), "M3M4_off": raw.mean(0)}
     for lam in LAM:
-        v["L" + str(lam)] = physical(pre, lam) if lam else pre
+        v["L" + str(lam)] = finish(physical(pre, lam) if lam else pre, z, act)
     for name in ["nonnegative_only", "nonnegative_monotone", "nonnegative_decay"]:
-        v[name] = physical(pre, 1000.0, kind=name)
+        v[name] = finish(physical(pre, 1000.0, kind=name), z, act)
 
-    def compute(u=raw, c=z, l=long, **params):
-        return physical(response(u, c, l, **params)[0], 1000.0)
+    def compute(u=raw, c=z, l=long, count=4, **params):
+        pair, weights = response(u, c, l, **params)
+        return finish(physical(pair, 1000.0), c, weights, count)
 
     for key, w in SCALE.items():
         wt = np.asarray(w, float) / sum(w)
@@ -191,7 +201,7 @@ def job(a):
         finally:
             M.SHORT_N = 4
             M.SHORT_DAYS = 3
-        v[key] = compute(c=c, l=long_term(own, c, W, n, d))
+        v[key] = compute(c=c, l=long_term(own, c, W, n, d), count=n)
     for name in ("short", "own", "long", "group", "edge", "spatial", "daily"):
         v["off_" + name] = compute(remove=name)
     v["fixed_ratio"] = compute(keep_short_ratio=True)
@@ -205,7 +215,7 @@ def job(a):
     # Compare displacement anchoring before and after the soft constraint adjustment.
     diff = float(par[:, 3].mean() - y[-1])
     v["no_anchor"] = base + diff
-    v["no_anchor_old"] = physical(pre + diff, 1000.0)
+    v["no_anchor_old"] = finish(physical(pre + diff, 1000.0), z, act)
     assert max(abs(v["L1000"] - base)) < E and np.isfinite(np.array(list(v.values()))).all()
     meta = {
         k: a[k] for k in ("jid", "cohort", "point", "segment", "start", "origin", "gap", "kind")

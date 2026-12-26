@@ -59,8 +59,9 @@ def origins(data):
 
 
 def initialize(data):
-    global readings
+    global readings, calendar
     readings = data
+    calendar = set(data.date)
 
 
 def predict(job):
@@ -74,7 +75,7 @@ def predict(job):
             & (visible.date < origin)
         )
         visible = visible.loc[~hidden]
-    result = forecast(visible, point, segment, origin)
+    result = forecast(visible, point, segment, origin, report_dates=calendar)
     day = date.fromisoformat(origin)
     return [
         dict(

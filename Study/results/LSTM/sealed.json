@@ -3,7 +3,7 @@
   "model": "LSTM",
   "script": "efe439972f88e904a06660f3ee47dd1e4d1e57f60a38d1e56d709e02d1895461",
   "training_source_sha256": "e60264d968799b75587553461d8e083e4878aeacbabe218bb9f01e33b8713bd5",
-  "inputmanifest": "8ea784a8161cf748024601f08958f78878b5e326721ec8d29d104154ce144a65",
+  "inputmanifest": "e56e75eab389a5767b26016c2482092eee59631d3d9b1a8d642a473caeb03114",
   "python": "3.12.10",
   "numpy": "1.26.4",
   "params": {
@@ -74,5 +74,6 @@
     100,
     24,
     2
-  ]
+  ],
+  "training_inputmanifest": "8ea784a8161cf748024601f08958f78878b5e326721ec8d29d104154ce144a65"
 }
